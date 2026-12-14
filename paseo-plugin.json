@@ -1,0 +1,13 @@
+{
+  "id": "heartbeat-quota-summary",
+  "name": "Heartbeat quota summary",
+  "description": "Runs a configured heartbeat and catches up once after a provider quota outage.",
+  "requirements": {
+    "paseo": ">=0.21.3",
+    "app": ">=0.21.3"
+  },
+  "media": [
+    "assets/settings.png",
+    "assets/paused.png"
+  ]
+}

@@ -1,0 +1,5 @@
+Heartbeat quota summary runs a recurring watch prompt for one agent per Paseo daemon. It pauses sends when provider quota is exhausted. Once Paseo confirms that quota is available again, the plugin sends a single catch-up prompt with the number of skipped heartbeats and any attempts that failed because of quota.
+
+In the plugin's settings, enter the full agent ID, an interval from 1 to 10,080 minutes, and the heartbeat prompt. You can also specify an absolute path for a custom Paseo daemon home. Pause the agent's built-in heartbeat separately to avoid duplicate runs. Turn on **Enable heartbeat** and save. The settings screen shows the current status.
+
+Requires Paseo 0.21.3 or later and access to the Paseo CLI on the daemon host. The plugin reads the agent's quota through the local Paseo CLI and needs a fresh usage report to confirm recovery. Paseo stores the prompt in plugin settings, and the plugin records scheduling progress and quota counts under the daemon home. The watch prompt and any catch-up summary become part of the agent's conversation and are sent to the configured agent provider when the agent runs.
